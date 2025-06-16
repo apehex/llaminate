@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "llaminate"
-version = "0.7.4"
+version = "0.7.5"
 description = "Optimized version of llama3 / gemma."
 authors = ["apehex <17317183+apehex@users.noreply.github.com>"]
 readme = ".github/README.md"
@@ -9,7 +9,7 @@ packages = [{include = "llaminate"}]
 [tool.poetry.dependencies]
 python = ">=3.10, <3.13"
 tensorflow = ">=2.16, <2.20"
-mlable = ">=0.20" # mlable = {path = "../mlable/", develop = true}
+mlable = ">=0.22" # mlable = {path = "../mlable/", develop = true}
 
 [tool.poetry.group.test.dependencies]
 pytest = "*"

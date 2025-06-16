@@ -3,7 +3,7 @@
 import keras
 import tensorflow as tf
 
-import mlable.blocks.transformer
+import mlable.blocks.attention.transformer
 
 # CONSTANTS ###################################################################
 

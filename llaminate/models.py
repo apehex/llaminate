@@ -5,7 +5,7 @@ import functools
 import keras
 import tensorflow as tf
 
-import mlable.blocks.transformer
+import mlable.blocks.attention.transformer
 import mlable.layers.embedding
 import mlable.layers.shaping
 
@@ -57,7 +57,7 @@ class Transformer(tf.keras.models.Model):
         self._embed = mlable.layers.embedding.TokunEmbedding(input_dim=256, output_dim=self._config['embed_dim'] // self._config['token_dim'], name='embed')
         # blocks
         self._blocks = [
-            mlable.blocks.transformer.ResidualDecoderBlock(
+            mlable.blocks.attention.transformer.ResidualDecoderBlock(
                 head_num=self._config['head_num'],
                 key_dim=self._config['head_dim'],
                 value_dim=self._config['head_dim'],
